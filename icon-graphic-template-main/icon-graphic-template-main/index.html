@@ -1,0 +1,126 @@
+<!doctype html>
+<!--
+   Basic template
+   -->
+<html lang="en">
+
+	<head>
+		<!-- Makes the page responsive and scaled to be read easily -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- Links to stylesheet -->
+		<link rel="stylesheet" type="text/css" href="styles.css">
+		<!-- Remember to update page title -->
+		<title>Are BIDs worth the cost for the neighborhood?</title>
+	</head>
+
+	<body>
+		<!-- All content goes here -->
+		
+		<!-- Main title section - wrapped in container for consistent width/padding -->
+		<div class="container">
+			<h1>
+				Are BIDs worth the cost for the neighborhood?
+			</h1>
+			<h4>By Sophie Roane</h4>
+			<p class="dek">NYC News Service looks into the services BIDS provide for neighboorhoods <p 
+				
+
+
+
+		</div>
+		
+		<!-- Hero image section - NOT in container so it can be full width on mobile, constrained on desktop -->
+	
+		<figure class="top-photo">
+			<!-- Main feature image with descriptive class -->
+			<img class="main_img" src="images/GrahamAve.JPG" alt="Graham Ave in East Williamsburg, street supported by the Graham Ave BID">
+			<!-- Image caption with credit information -->
+			<figcaption class="head-photo">Graham Ave in East Williamsburg, street supported by the Graham Ave BID. <span class="credit">Credit: Sophie Roane</span></figcaption>
+		</figure>
+
+<!-- Introductory text section - back in container for consistent width -->
+		<div class="container">
+			<!-- Lead paragraph with special styling (intro class makes it wider on large screens) -->
+			<p class="intro">Business Improvement Districts (BIDs), are localized non-profit organizations providing neighborhood services, supplementing what the city provides. 
+			</p>
+			<!-- Regular body paragraph -->
+			<p>
+				Gothamist reported that North Williamsburg is likely to get a new BID, but not everyone is excited about it. Property owners are concerned with costs they have to pay for the BID, renters are concerned that cost will pass to them, and many view BIDs as more helpful corporate enterprises than local ones. So what are BIDs actually bringing to the neighborhood? To access this question, NYC New Service reviewed the aggregated expense allocation of BIDs, by borough, using the Open Data NYC BID Trend Report for 2025
+			</p>
+		</div>
+
+
+		<section id="chart" class="panel">
+  
+  <section id="chart" class="panel">
+  <span class="kicker"></span>
+  <h2 style="font-size:28px"></h2>
+
+  <iframe 
+  title="BID SPEND ALLOCATION by BOROUGH, 2025" aria-label="Stacked Bars" id="datawrapper-chart-OB2xE" src="https://datawrapper.dwcdn.net/OB2xE/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="267" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+   
+  </iframe>
+
+</section>
+		
+		<!-- Introductory text section - back in container for consistent width -->
+		<div class="container">
+			<!-- Lead paragraph with special styling (intro class makes it wider on large screens) -->
+			<p class="intro">While each BID is different, most of the expense typically goes towards efforts and running the BID. What the data does not reveal is community outreach and anti-displacement efforts that some BIDs are working to provide.
+			</p>
+			<!-- Regular body paragraph -->
+			<p>
+				Ki-Sang Yi, an urban planner at East Williamsburg Collective (an off-shoot of two East Williamsburg BIDs ) says that while BIDs most do spend most resources keeping streets clean, they also focus on improving the neighborhood for the existing community and keeping life-long residents and business in place.
+
+Yi says, “Almost all of our operations and programming are about supporting the existing community and making sure we take an antidisplacement strategy when we have that choice.” 
+
+They do this by working directly with business owners to help secure loan financing, connect them with the city’s small business resources, and create succession plans if an owner wants to retire. 
+
+
+			</p>
+		</div>
+		
+		<!-- Section heading - NOT in container but gets width/centering from CSS -->
+		<!-- <h3>Immortality and Health Are Compatible </h3> -->
+		
+		<!-- Three-column layout container - uses inline-block layout (formerly flexbox) -->
+		<!-- flex box on tablet and desktop -->
+		<div class="icon-container">
+			<h3>Immortality and Health Are Compatible </h3>
+
+			<!-- First column: Kidney care tip -->
+			<!-- each graphic is actually multiple elements grouped in a div -->
+			<div class="graphic" id="icon1">
+				<!-- Inner wrapper div (could be simplified but maintains structure) -->
+				<div class="icon">
+					<!-- Column title -->
+					<h4>Water Kidneys</h4>
+					<!-- Column icon/image -->
+					<img src="images/kidneys.png">
+					<!-- Column description text -->
+					<figcaption class="graphic-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. 
+					</figcaption>
+				</div>
+			</div>
+			
+			<!-- Second column: Stomach care tip -->
+			<div class="graphic" id="icon2">
+				<div class="icon">
+					<h4>Belly 20% Empty</h4>
+					<img src="images/stomach.png">
+					<figcaption class="graphic-text">Suspendisse potenti. Aliquam vel condimentum justo. In eleifend leo augue, id laoreet sapien posuere sed. Morbi lobortis urna justo. Nulla. </figcaption>
+				</div>
+			</div>
+			
+			<!-- Third column: Lung care tip -->
+			<div class="graphic" id="icon3">
+				<div class="icon">
+					<h4>Take in Fresh Air</h4>
+					<img src="images/lungs.png">
+					<figcaption class="graphic-text">Ut quam lacus, efficitur vulputate nunc ut, efficitur aliquam justo. Cras tempus, massa sit amet rhoncus ullamcorper, arcu lorem elementum.</figcaption>
+				</div>
+			</div>
+		</div>
+	</body>
+
+</html>
